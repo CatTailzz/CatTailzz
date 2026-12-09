@@ -33,7 +33,7 @@
 <p align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-CatTailzz-black?style=for-the-badge&logo=github)](https://github.com/CatTailzz)
-[![Twitter](https://img.shields.io/badge/Twitter-@cattailjj-blue?style=for-the-badge&logo=twitter)](https://x.com/cattailjj)
+[![LeetCode Knight](https://img.shields.io/badge/LeetCode-Knight-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=24292f)](https://leetcode.cn/u/cattailjj/)
 
 </p>
 
